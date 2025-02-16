@@ -1,0 +1,10 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\test1",
+    "\\test1\\test1",
+    "\\test1\\x64"
+  ],
+  "SelectedNode": "\\test1\\test1\\test1.c",
+  "PreviewInSolutionExplorer": false
+}
