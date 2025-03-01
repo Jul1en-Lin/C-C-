@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code_C\\2025\\Project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A7CFD1E-1656-4A24-8579-17EA3F69B80E}|Project1\\Project1.vcxproj|D:\\Code_C\\2025\\Project1\\Project1\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2A7CFD1E-1656-4A24-8579-17EA3F69B80E}|Project1\\Project1.vcxproj|solutionrelative:Project1\\test.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A7CFD1E-1656-4A24-8579-17EA3F69B80E}|Project1\\Project1.vcxproj|D:\\Code_C\\2025\\Project1\\Project1\\game.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2A7CFD1E-1656-4A24-8579-17EA3F69B80E}|Project1\\Project1.vcxproj|solutionrelative:Project1\\game.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A7CFD1E-1656-4A24-8579-17EA3F69B80E}|Project1\\Project1.vcxproj|D:\\Code_C\\2025\\Project1\\Project1\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2A7CFD1E-1656-4A24-8579-17EA3F69B80E}|Project1\\Project1.vcxproj|solutionrelative:Project1\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 209,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "game.h",
+              "DocumentMoniker": "D:\\Code_C\\2025\\Project1\\Project1\\game.h",
+              "RelativeDocumentMoniker": "Project1\\game.h",
+              "ToolTip": "D:\\Code_C\\2025\\Project1\\Project1\\game.h",
+              "RelativeToolTip": "Project1\\game.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-02-26T15:18:14.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "game.c",
+              "DocumentMoniker": "D:\\Code_C\\2025\\Project1\\Project1\\game.c",
+              "RelativeDocumentMoniker": "Project1\\game.c",
+              "ToolTip": "D:\\Code_C\\2025\\Project1\\Project1\\game.c",
+              "RelativeToolTip": "Project1\\game.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-02-26T15:18:06.016Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 191,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.c",
+              "DocumentMoniker": "D:\\Code_C\\2025\\Project1\\Project1\\test.c",
+              "RelativeDocumentMoniker": "Project1\\test.c",
+              "ToolTip": "D:\\Code_C\\2025\\Project1\\Project1\\test.c",
+              "RelativeToolTip": "Project1\\test.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-02-26T15:17:55.849Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
